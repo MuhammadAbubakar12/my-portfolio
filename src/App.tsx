@@ -262,7 +262,7 @@ export default function Portfolio() {
                   {/* Circular gradient border container */}
                   <div className="relative bg-gradient-to-br from-blue-500 to-purple-600 border-8 border-white dark:border-gray-900 rounded-full w-96 h-96 md:w-80 md:h-80 shadow-2xl flex items-center justify-center overflow-hidden group">
                     <img
-                      src="/images/profile.png"
+                      src="/images/profile.webp"
                       alt="Muhammad Abubakar"
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
